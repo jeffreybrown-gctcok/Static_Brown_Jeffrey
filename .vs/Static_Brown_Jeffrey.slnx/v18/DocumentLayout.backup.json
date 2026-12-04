@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JEFFREYBROWN\\OneDrive - Green Country Technology Center\\Documents\\School Work\\C# Beginner\\Static Members\\Static_Brown_Jeffrey\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0E73BFC-BA6F-4522-9913-C02493259B66}|Static_Brown_Jeffrey.csproj|c:\\users\\jeffreybrown\\onedrive - green country technology center\\documents\\school work\\c# beginner\\static members\\static_brown_jeffrey\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0E73BFC-BA6F-4522-9913-C02493259B66}|Static_Brown_Jeffrey.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0E73BFC-BA6F-4522-9913-C02493259B66}|Static_Brown_Jeffrey.csproj|c:\\users\\jeffreybrown\\onedrive - green country technology center\\documents\\school work\\c# beginner\\static members\\static_brown_jeffrey\\calculate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0E73BFC-BA6F-4522-9913-C02493259B66}|Static_Brown_Jeffrey.csproj|solutionrelative:calculate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JEFFREYBROWN\\OneDrive - Green Country Technology Center\\Documents\\School Work\\C# Beginner\\Static Members\\Static_Brown_Jeffrey\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\JEFFREYBROWN\\OneDrive - Green Country Technology Center\\Documents\\School Work\\C# Beginner\\Static Members\\Static_Brown_Jeffrey\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:37:06.064Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculate.cs",
+              "DocumentMoniker": "C:\\Users\\JEFFREYBROWN\\OneDrive - Green Country Technology Center\\Documents\\School Work\\C# Beginner\\Static Members\\Static_Brown_Jeffrey\\Calculate.cs",
+              "RelativeDocumentMoniker": "Calculate.cs",
+              "ToolTip": "C:\\Users\\JEFFREYBROWN\\OneDrive - Green Country Technology Center\\Documents\\School Work\\C# Beginner\\Static Members\\Static_Brown_Jeffrey\\Calculate.cs",
+              "RelativeToolTip": "Calculate.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:37:44.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
